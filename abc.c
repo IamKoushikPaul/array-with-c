@@ -5,18 +5,18 @@ void displayMenu()
 {
     printf("\n*** Calculator Menu ***\n");
     printf("1. Addition\n");
-    printf("2. Subtraction\n");
+    printf ("2. Subtraction\n");
     printf("3. Multiplication\n");
     printf("4. Division\n");
     printf("5. Modulus (Integers only)\n");
     printf("6. Power (x^y)\n");
     printf("7. Square Root\n");
-    printf("8. Logarithm (Base 10)\n");
+    printf("8. Lo garithm (Base 10)\n");
     printf("9. Natural Logarithm (ln)\n");
     printf("10. Sine (degrees)\n");
     printf("11. Cosine (degrees)\n");
     printf("12. Tangent (degrees)\n");
-    printf("13. Factorial\n");
+    printf("13. Facto rial\n");
     printf("0. Exit\n");
 }
 
